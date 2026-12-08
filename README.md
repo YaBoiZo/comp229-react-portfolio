@@ -1,11 +1,18 @@
-# COMP229 React Portfolio
+# Personal Portfolio
 
-Zohaib Syed's personal portfolio website, created for COMP229 Assignment 1. The application uses React and provides six routes: Home, About, Projects, Education, Services, and Contact.
+[![Live](https://img.shields.io/badge/live-Vercel-black?logo=vercel)](https://zohaib-syed-portfolio.vercel.app) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-## Links
+**Live:** https://zohaib-syed-portfolio.vercel.app
 
-- Live portfolio: https://zohaib-syed-portfolio.vercel.app
-- GitHub repository: https://github.com/YaBoiZo/comp229-react-portfolio
+My portfolio site: who I am, what I've built, my education, the services I offer and a way to get in touch.
+
+## Features
+
+- Six responsive pages: Home, About, Projects, Education, Services, Contact
+- Project case studies with original images
+- Downloadable resume and an original monogram logo
+- Contact form that captures visitor input
+- Lint and production build checks, deployed on Vercel
 
 ## Run locally
 
@@ -14,24 +21,10 @@ npm install
 npm run dev
 ```
 
-Open the local URL shown in the terminal.
-
-## Production build
+## Build
 
 ```bash
 npm run build
 ```
 
-## Assignment status
-
-- Responsive six-page navigation
-- Original monogram logo and favicon
-- Home welcome message, mission statement, and calls to action
-- Professional biography, headshot, and downloadable résumé
-- Three project case studies with original supporting images
-- Education and business-management credentials
-- Web development, custom chatbot, and automation services
-- Contact form captures visitor input and redirects to Home
-- Production build and lint checks pass
-
-The source is version controlled with Git and published to GitHub. The production portfolio is hosted publicly on Vercel.
+Built for COMP229 (Web Application Development) at Centennial College.
