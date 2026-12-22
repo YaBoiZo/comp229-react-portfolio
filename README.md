@@ -1,6 +1,6 @@
 # Personal Portfolio
 
-[![Live](https://img.shields.io/badge/live-Vercel-black?logo=vercel)](https://zohaib-syed-portfolio.vercel.app) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+[![Live](https://img.shields.io/badge/live-Vercel-black?logo=vercel)](https://zohaib-syed-portfolio.vercel.app) ![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
 **Live:** https://zohaib-syed-portfolio.vercel.app
 
